@@ -1,0 +1,2 @@
+-r requirements.txt
+# Neo4j driver is already included in the core requirements.
